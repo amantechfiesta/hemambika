@@ -1,0 +1,216 @@
+/* --- Global Layout & Fonts --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8; /* Soft, modern background */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    background-color: #6a4c93; /* Creative purple tone */
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar ul {
+    list-style: none;
+}
+
+.navbar ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+.navbar ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.navbar ul li a:hover, 
+.navbar ul li a.active {
+    background-color: #8b5fbf;
+}
+
+/* --- Container & Spacing --- */
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-radius: 12px;
+    border-top: 6px solid #6a4c93;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* --- Header & Profile Placeholder --- */
+.profile-header {
+    margin-bottom: 30px;
+}
+
+.profile-placeholder {
+    width: 130px;
+    height: 130px;
+    background-color: #e2e8f0;
+    border: 3px dashed #a0aec0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+    color: #718096;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+h1 {
+    color: #2d3748;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #6a4c93;
+    font-weight: 500;
+    font-style: italic;
+}
+
+/* --- Links & Typography --- */
+a {
+    color: #6a4c93;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.section-block {
+    margin-bottom: 35px;
+}
+
+h3 {
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    color: #4a5568;
+}
+
+/* --- Tables --- */
+.contact-info-table {
+    width: 100%;
+    margin-bottom: 30px;
+    background-color: #f7fafc;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.align-left { text-align: left; padding: 10px; }
+.align-right { text-align: right; padding: 10px; }
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.data-table th, 
+.data-table td {
+    border: 1px solid #cbd5e0;
+    padding: 12px;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: #edf2f7;
+    color: #4a5568;
+}
+
+/* --- Lists --- */
+ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.experience-list {
+    list-style-type: square;
+}
+
+.experience-list li {
+    margin-bottom: 10px;
+}
+
+.project {
+    margin-bottom: 20px;
+    background: #fdfdfd;
+    padding: 15px;
+    border-left: 4px solid #6a4c93;
+    border-radius: 4px;
+}
+
+/* --- Form Design --- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #4a5568;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #6a4c93;
+    outline: none;
+}
+
+.submit-btn {
+    background-color: #6a4c93;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.05rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    align-self: flex-start;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #553c75;
+}
